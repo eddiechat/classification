@@ -1,0 +1,11 @@
+torch
+torchvision
+torchaudio
+transformers
+datasets
+evaluate
+accelerate
+scikit-learn
+pandas
+optimum[onnxruntime-gpu]
+onnxruntime-gpu

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+email-classifier/
+venv/
+.venv/
+env/
+
+# Model artifacts (large files - don't commit)
+models/
+results/
+
+# Dataset (may contain private emails)
+dataset/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
